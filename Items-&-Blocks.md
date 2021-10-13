@@ -16,3 +16,12 @@ An incredible weapon which can be crafted using 4 scythe fragments and 2 sticks.
 
 ## Pumpkin Launcher
 The pumpkin launcher is a classic halloween weapon designed to enhance your ranged weapon needs. The weapon takes pumpkins, carved pumpkis, jack o' lanterns, or any other item added to the `c:pumpkins` tag as ammo. The pumpkin launcher will fire slow but explosive pumpkins into the air which can also destroy terrain if the `MOB_GRIEFING` gamerule is enabled. The weapon can be crafted with 3 blackstone, 1 gunpowder, and a pumpkin.
+
+## Vampirism Serum
+A serum crafted by the blood of the vampires. When a player fully drinks and consumes the serum, they will absorb the lifestealing abilities of a vampire. These abilities allow the player to recieve a small health boost effect upon killing mobs. The serum can be crafted with 8 vampire blood around a glass bottle.
+
+## Vampire Blood
+Droplets of blood obtained by striking down a vampire. Can be used to craft Vampirism Serum.
+
+## Scythe Fragment
+A fragment of a scythe blade which can be used to craft a Reaping Scythe. Dropped from killing Shadow Reapers.
