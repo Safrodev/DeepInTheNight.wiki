@@ -31,3 +31,10 @@ Shadow Reapers are mysterious entities that spawn where a player died. Shadow Re
 - Good Vision
 - Drops: _1 Scythe Fragment_
 ## Scarecrow
+Scarecrows are hostile entities that spawn in plains biomes. They will attack players and iron golems. Scarecrows tend to not move far or often but they will quickly move towards a target. These are fairly easy to kill and spawn only during the night.
+
+**Attributes**
+- Slow Speed
+- Low Attack Damage
+- Good Vision
+- Drops: _0-2 Wheat, 0-1 Pumpkin_
