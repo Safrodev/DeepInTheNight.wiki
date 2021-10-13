@@ -1,5 +1,3 @@
-# Entities
-
 ## Vampire
 
 ## Headless Horseman
