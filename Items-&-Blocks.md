@@ -1,0 +1,18 @@
+## Death's Axe
+A powerful axe dropped by the Headless Horseman. 
+
+**Attributes**
+- 1.6 Attack Speed
+- 6 Damage
+
+## Reaping Scythe
+An incredible weapon which can be crafted using 4 scythe fragments and 2 sticks. The Reaping Scythe is said to hold the gift of the Grim Reaper, allowing the player to have increased attack and breaking ranges while using the weapon.
+
+**Attributes**
+- 1 Attack Speed
+- 7 Damage
+- 4 Attack Range
+- 4 Reach
+
+## Pumpkin Launcher
+The pumpkin launcher is a classic halloween weapon designed to enhance your ranged weapon needs. The weapon takes pumpkins, carved pumpkis, jack o' lanterns, or any other item added to the `c:pumpkins` tag as ammo. The pumpkin launcher will fire slow but explosive pumpkins into the air which can also destroy terrain if the `MOB_GRIEFING` gamerule is enabled. The weapon can be crafted with 3 blackstone, 1 gunpowder, and a pumpkin.
