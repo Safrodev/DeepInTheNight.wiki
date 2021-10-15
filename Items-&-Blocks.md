@@ -24,7 +24,7 @@ A serum crafted by the blood of the vampires. When a player fully drinks and con
 The broken doll is a decoration block that can be found in fletcher, tannery, and shepard village chests. During the day the day the doll will do nothing. If the player tries to interact or move the doll at night, it will be extremely upset. You wouldn't want that to happen would you?
 
 ## Vampire Blood
-Droplets of blood obtained by striking down a vampire. Can be used to craft Vampirism Serum.
+Droplets of blood obtained by striking down a vampire. When vampire blood is fed to a rabbit(by interacting with it), the rabbit will consume the blood and transform into a Killer Bunny. Vampire Blood can also be used to craft Vampirism Serum.
 
 ## Scythe Fragment
 A fragment of a scythe blade which can be used to craft a Reaping Scythe. Dropped from killing Shadow Reapers.
