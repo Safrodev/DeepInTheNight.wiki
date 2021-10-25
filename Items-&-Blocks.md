@@ -28,3 +28,6 @@ Droplets of blood obtained by striking down a vampire. When vampire blood is fed
 
 ## Scythe Fragment
 A fragment of a scythe blade which can be used to craft a Reaping Scythe. Dropped from killing Shadow Reapers.
+
+## Bandage
+Can be used when a player or living entity has the bleeding effect. When fully used, the bandage will remove the entities' bleeding and heal them for 2 health (1 heart). Crafted with one of any color wool and 2 paper.
