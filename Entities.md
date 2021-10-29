@@ -23,7 +23,7 @@ Crows are non-hostile creatures that spawn and wander your world. They tend to s
 - Good Vision
 - Drops: _0-2 Feathers, 0-1 Black Dye_
 ## Shadow Reaper
-Shadow Reapers are mysterious entities that spawn where a player died. Shadow Reapers are non-hostile and will run away and avoid the player. They are said to be shadows of the player, haunting them and sent by the Grim Reaper himself. Shadow Reapers are fairly easy to kill, if you can catch them.
+Shadow Reapers are mysterious entities that spawn where a has player died. Shadow Reapers are non-hostile and will run away and avoid the player. They are said to be shadows of the player, haunting them and sent by the Grim Reaper himself. Shadow Reapers are fairly easy to kill, if you can catch them.
 
 **Attributes**
 - Fast Speed
